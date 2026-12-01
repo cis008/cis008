@@ -1,92 +1,122 @@
 # Hi, I'm Archit Jagtap
 
-AI Developer | Full Stack Developer | Software Engineering Student
+**AI Developer | Machine Learning Enthusiast | Full-Stack Developer**
 
-I build AI-powered applications, automation tools, web platforms, and intelligent systems using modern technologies. I enjoy creating projects that solve real-world problems and improve user experiences.
+I'm a Computer Science and Engineering student focused on building intelligent applications, AI-powered solutions, automation systems, and scalable software products.
+
+I work at the intersection of Artificial Intelligence, Machine Learning, and Software Engineering, with an interest in developing practical solutions that solve real-world problems.
 
 ---
 
 ## About Me
 
-- Working on AI-based applications and automation systems
-- Interested in Artificial Intelligence, Full Stack Development, and Software Engineering
-- Building projects using Python, Django, Flask, Flutter, and JavaScript
-- Exploring Agentic AI, Machine Learning, and AI Assistants
-- Passionate about creating scalable and user-friendly products
+- Developing AI-powered applications and intelligent automation systems.
+- Exploring Agentic AI, Large Language Models, RAG, and Multi-Agent Systems.
+- Building full-stack applications using Python, Django, Flask, React, and JavaScript.
+- Working with Machine Learning, Deep Learning, and data-driven applications.
+- Interested in AI Engineering, Software Development, and Financial Technology.
+- Focused on building scalable, efficient, and user-centric solutions.
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-### Languages
+### Programming Languages
 - Python
 - JavaScript
 - Java
+- C++
 - Dart
 - SQL
 
-### Frontend
-- HTML
-- CSS
-- React
+### Frontend Development
+- React.js
+- HTML5
+- CSS3
+- Tailwind CSS
 - Flutter
 - Streamlit
 
-### Backend
-- Flask
+### Backend Development
 - Django
+- Flask
+- FastAPI
 - Firebase
+- REST APIs
 
-### AI & Tools
-- OpenAI API
-- Gemini API
+### AI & Machine Learning
 - Machine Learning
+- Deep Learning
+- Generative AI
+- Large Language Models (LLMs)
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Natural Language Processing
+- TensorFlow / Keras
+- PyTorch
+- LangChain
+- CrewAI
+
+### Databases & Tools
+- MySQL
+- Qdrant
 - Git & GitHub
+- Docker
+- n8n
+- Linux
 
 ---
 
 ## Projects
 
 ### AI Guru
-AI-powered assistant platform with conversational AI and productivity features.
+An AI-powered educational assistant designed to deliver interactive learning experiences through conversational AI and intelligent productivity features.
 
 ### ReforestTogether
-Community-driven reforestation and carbon offset platform built using React and TypeScript.
+A community-driven reforestation and carbon offset platform built using React and TypeScript, promoting environmental sustainability and community participation.
 
 ### Tournament Bracket Generator
-Flask-based tournament system with visual brackets and admin controls.
+A Flask-based tournament management system featuring automated bracket generation, visual tournament structures, and administrative controls.
 
 ### JARVIS Assistant
-Voice-controlled AI assistant using Python and Arduino integration.
+A voice-controlled personal assistant developed using Python and Arduino integration, enabling voice-based interactions and hardware automation.
 
 ### Financial Report Parser
-AI-powered financial statement parser with analytics and graph generation.
+An AI-powered financial document processing application designed to extract financial information, perform analytics, and generate visual insights from financial statements.
 
 ---
 
 ## Currently Learning
 
-- Advanced AI Systems
-- Agentic AI
-- Large Language Models
+- Advanced Agentic AI Systems
+- Multi-Agent Architectures
+- Large Language Models and Fine-Tuning
+- RAG Pipelines and Vector Databases
+- AI Workflow Automation
+- Cloud Computing and Deployment
 - Scalable Backend Architecture
-- Cloud Deployment
-
-
-
-## Connect With Me
-
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINK
-- Email: yourmail@example.com
 
 ---
 
-"Building intelligent systems that create real-world impact."
+## Areas of Interest
 
- reach me through my email Id architjagtap38@gmail.com
+- Artificial Intelligence and Machine Learning
+- Generative AI and Agentic Systems
+- Full-Stack Software Engineering
+- Data Science and Analytics
+- Financial Technology
+- Intelligent Automation
 
-<!---
-cis008/cis008 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+## Connect With Me
+
+- **GitHub:** https://github.com/cis008
+- **Email:** architjagtap38@gmail.com
+- **LinkedIn:** Add your LinkedIn profile URL
+
+For collaborations, project discussions, or professional opportunities, feel free to reach out through email.
+
+---
+
+**Building intelligent systems and transforming innovative ideas into practical solutions.**
